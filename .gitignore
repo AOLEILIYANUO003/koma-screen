@@ -1,0 +1,26 @@
+# Build outputs
+bin/
+obj/
+/*.exe
+Release/
+
+# Local runtime configuration
+config.ini
+
+# Marketing & draft assets
+marketing/
+
+# Local font extraction / build helper scripts
+scripts/
+
+# Temporary / OS / Editor files
+*.tmp
+*.bak
+*.log
+*.user
+*.suo
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
